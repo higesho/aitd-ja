@@ -15,7 +15,7 @@ GOG.com で販売されている版を対象に、第1作から順に日本語�
 | 作品 | 状態 | ダウンロード |
 |---|---|---|
 | アローン・イン・ザ・ダーク（Alone in the Dark） | 公開中 | [AloneInTheDark_JP.zip](https://github.com/higesho/aitd-ja/releases/tag/aitd1-v1.0) |
-| アローン・イン・ザ・ダーク2（Alone in the Dark 2） | 準備中 | ― |
+| アローン・イン・ザ・ダーク2（Alone in the Dark 2） | 公開中 | [AloneInTheDark2_JP.zip](https://github.com/higesho/aitd-ja/releases/tag/aitd2-v1.0) |
 | アローン・イン・ザ・ダーク3（Alone in the Dark 3） | 準備中 | ― |
 
 入れ方と外し方は、サイトの各作品のページをご覧ください。
