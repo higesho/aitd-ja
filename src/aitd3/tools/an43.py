@@ -140,7 +140,7 @@ def main():
         assert (new[i][:Y0] == A[i][:Y0]).all() and (new[i][Y1:] == A[i][Y1:]).all()
     recs = raw_records(SRC)
     n = len(recs)
-    out = bytearray(4 + 4 * n + 4)
+    out = bytearray(4 + 4 * n)
     offs = []
     first = CAPS[0][0]
     for i in range(n):

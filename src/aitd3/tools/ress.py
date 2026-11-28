@@ -55,7 +55,7 @@ def main():
         a[oy + y, ox + x] = BODY
     d[:64000] = a.tobytes()
     n = len(recs)
-    out = bytearray(4 + 4 * n + 4)
+    out = bytearray(4 + 4 * n)
     offs = []
     for i in range(n):
         offs.append(len(out))

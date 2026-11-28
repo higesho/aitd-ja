@@ -121,7 +121,7 @@ def read_pak(path):
 def write_pak(path, datas):
     """縮めずに書く（縮め方 0）"""
     n = len(datas)
-    out = bytearray(4 + 4 * n + 4)
+    out = bytearray(4 + 4 * n)
     offs = []
     for data in datas:
         offs.append(len(out))
