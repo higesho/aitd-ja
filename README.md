@@ -16,7 +16,7 @@ GOG.com で販売されている版を対象に、第1作から順に日本語�
 |---|---|---|
 | アローン・イン・ザ・ダーク（Alone in the Dark） | 公開中 | [AloneInTheDark_JP.zip](https://github.com/higesho/aitd-ja/releases/tag/aitd1-v1.0) |
 | アローン・イン・ザ・ダーク2（Alone in the Dark 2） | 公開中 | [AloneInTheDark2_JP.zip](https://github.com/higesho/aitd-ja/releases/tag/aitd2-v1.0) |
-| アローン・イン・ザ・ダーク3（Alone in the Dark 3） | 準備中 | ― |
+| アローン・イン・ザ・ダーク3（Alone in the Dark 3） | 公開中 | [AloneInTheDark3_JP.zip](https://github.com/higesho/aitd-ja/releases/tag/aitd3-v1.0) |
 
 入れ方と外し方は、サイトの各作品のページをご覧ください。
 どのMODも、ゲームのファイルを書き換えません。配布物には原作のプログラムやデータは入っていません。
